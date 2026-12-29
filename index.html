@@ -186,56 +186,61 @@
 		</tbody></table>
 
 		<!-- Start of Posters -->
-			<table style="width:100%; border:0; border-spacing:0; border-collapse:separate; margin:auto;"><tbody>
-			    <tr>
-			      <!-- Poster 1: MLCB 2026 -->
-			      <td style="padding:16px; width:50%; vertical-align:top; text-align:center;">
-			        <a href="images/MLCB_poster.pdf" target="_blank">
-			          <img src="images/MLCB_poster.jpg" width="90%" style="border:1px solid #ddd;">
-			        </a>
-			        <p style="margin:8px 0 0 0;">
-			          <a href="images/MLCB_poster.pdf" target="_blank">
-						  <strong>Phylogeny-Guided Deep Learning Models of Cross-Species Chromatin Accessibility for Enhancer Discovery in Primary Motor Cortex.</strong>
-					  </a><br>
-			          <strong>Inkar Kapen</strong>, Jessie Puckett, Morgan Wirthlin, Trygve E. Bakken, Nelson J. Johansen <br>
-			          <em>Machine Learning in Computational Biology (MLCB) Conference, 2026</em>
-			        </p>
-			      </td>
+			<style>
+			  .poster-grid { display:grid; grid-template-columns:1.2fr 0.8fr; gap:16px; padding:0 16px 16px 16px; align-items:center; }
+			  .poster-grid .poster { text-align:center; }
+			  .poster-grid .poster-main { grid-row:span 2; }
+			  .poster-grid .poster-main img { width:100%; height:auto; border:1px solid #ddd; }
+			  .poster-grid .poster-small .poster-img { width:100%; aspect-ratio:4/3; object-fit:contain; border:1px solid #ddd; background:#fff; }
+			  .poster-grid p { margin:8px 0 0 0; }
+			  @media (max-width:600px) { .poster-grid { grid-template-columns:1fr; } .poster-grid .poster-main { grid-row:auto; } }
+			</style>
+			<div class="poster-grid">
+			  <!-- Poster 1: MLCB 2026 (large, left) -->
+			  <div class="poster poster-main">
+			    <a href="images/MLCB_poster.pdf" target="_blank">
+			      <img src="images/MLCB_poster.jpg">
+			    </a>
+			    <p>
+			      <a href="images/MLCB_poster.pdf" target="_blank">
+			        <strong>Phylogeny-Guided Deep Learning Models of Cross-Species Chromatin Accessibility for Enhancer Discovery in Primary Motor Cortex.</strong>
+			      </a><br>
+			      <strong>Inkar Kapen</strong>, Jessie Puckett, Morgan Wirthlin, Trygve E. Bakken, Nelson J. Johansen <br>
+			      <em>Machine Learning in Computational Biology (MLCB) Conference, 2026</em>
+			    </p>
+			  </div>
 
-			      <!-- Poster 2: SfN 2024 -->
-			      <td style="padding:16px; width:50%; vertical-align:top; text-align:center;">
-			        <a href="images/SFNPoster.pdf" target="_blank">
-			          <img src="images/SFNPoster.jpg" width="90%" style="border:1px solid #ddd;">
-			        </a>
-			        <p style="margin:8px 0 0 0;">
-			          <a href="images/SFNPoster.pdf" target="_blank">
-						  <strong>Probabilistic Inference of Anatomical Region Underlying Whole Brain Tiling.</strong>
-					  </a><br>
-			          <strong>Inkar Kapen</strong>, Matthew Schmitz, Aaron Garcia, Rebecca D. Hodge, Trygve E. Bakken, Nelson J. Johansen <br>
-			          <em>Society for Neuroscience Conference, 2024</em>
-			        </p>
-			      </td>
-			    </tr>
-			    <tr>
-			      <!-- Poster 3: UW capstone 2023 -->
-			      <td style="padding:16px; width:50%; vertical-align:top; text-align:center;">
-			        <a href="images/capstone_poster.pdf" target="_blank">
-			          <img src="images/capstone_poster_image_new.jpg" width="90%" style="border:1px solid #ddd;">
-			        </a>
-			        <p style="margin:8px 0 0 0;">
-			          <a href="images/capstone_poster.pdf" target="_blank">
-						  <strong>Identifying Rural Communities Using Satellite Imagery and Deep Learning</strong>
-					  </a><br>
-			          <strong>Inkar Kapen</strong>, Afra Mashhadi<br>
-			          <em><a href="https://new.expo.uw.edu/expo/apply/676/proceedings/offering_session/1417">
-						  University of Washington Undergraduate Research Symposium, 2023</a> (oral); </em>
-					  <em><a href="https://www.uwb.edu/stem/news/2023/06/09/symposium-showcases-undergraduate-research-recognizes-outstanding-mentors">
-						  University of Washington Bothell STEM Symposium, 2023</a> (poster).</em>
-			        </p>
-			      </td>
-			      <td style="padding:16px; width:50%;"></td>
-			    </tr>
-			  </tbody></table>
+			  <!-- Poster 2: SfN 2024 (right, top) -->
+			  <div class="poster poster-small">
+			    <a href="images/SFNPoster.pdf" target="_blank">
+			      <img class="poster-img" src="images/SFNPoster.jpg">
+			    </a>
+			    <p>
+			      <a href="images/SFNPoster.pdf" target="_blank">
+			        <strong>Probabilistic Inference of Anatomical Region Underlying Whole Brain Tiling.</strong>
+			      </a><br>
+			      <strong>Inkar Kapen</strong>, Matthew Schmitz, Aaron Garcia, Rebecca D. Hodge, Trygve E. Bakken, Nelson J. Johansen <br>
+			      <em>Society for Neuroscience Conference, 2024</em>
+			    </p>
+			  </div>
+
+			  <!-- Poster 3: UW capstone 2023 (right, bottom) -->
+			  <div class="poster poster-small">
+			    <a href="images/capstone_poster.pdf" target="_blank">
+			      <img class="poster-img" src="images/capstone_poster_image_new.jpg">
+			    </a>
+			    <p>
+			      <a href="images/capstone_poster.pdf" target="_blank">
+			        <strong>Identifying Rural Communities Using Satellite Imagery and Deep Learning</strong>
+			      </a><br>
+			      <strong>Inkar Kapen</strong>, Afra Mashhadi<br>
+			      <em><a href="https://new.expo.uw.edu/expo/apply/676/proceedings/offering_session/1417">
+			        University of Washington Undergraduate Research Symposium, 2023</a> (oral); </em>
+			      <em><a href="https://www.uwb.edu/stem/news/2023/06/09/symposium-showcases-undergraduate-research-recognizes-outstanding-mentors">
+			        University of Washington Bothell STEM Symposium, 2023</a> (poster).</em>
+			    </p>
+			  </div>
+			</div>
 			<!-- End of Posters -->
 
 
